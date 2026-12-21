@@ -60,7 +60,7 @@ class Accounts {
 int main() {
 	Accounts users;
   
-  users.addUser("Dummy1", "123");
+  users.addUser("Dummy1", "123"); // you can customize the username and password
   users.addUser("Dummy2", "213");
 
   string name, password;
